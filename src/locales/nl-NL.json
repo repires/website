@@ -42,30 +42,7 @@
     "AppendixText": "Project Bluefin is geen afgewerkt product, het is een doorlopend passieproject onderhouden door [cloud-native enthousiastelingen](https://github.com/ublue-os/bluefin/graphs/contributors) die op zoek zijn naar een betrouwbaardere en beter onderhoudbare Linux-desktopervaring. Bekijk de [openstaande issues](https://github.com/ublue-os/bluefin/issues).\n\nZe vertegenwoordigt de state-of-the-art ... een mooi en uniek wezen. Een perfecte roofdier voor een wereld die onvermijdelijk uitdagingen zal tegenkomen. We moeten ons aanpassen. We kunnen het **samen** doen."
   },
   "TryBluefin": {
-    "Title": "Probeer Bluefin",
-    "Description": "Gebruik het onderstaande formulier om de juiste ISO-downloadlink voor je hardware en gebruikssituatie te krijgen. Het team raadt aan om <a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> te gebruiken om installatiemedia te maken:",
-    "Developer": {
-      "Question": "Ben je een ontwikkelaar?",
-      "DefaultSelection": "Ontwikkelaarstools opnemen",
-      "Yes": "Ja",
-      "No": "Nee"
-    },
-    "Gpu": {
-      "Question": "Wie is de leverancier van je primaire GPU? ",
-      "DefaultSelection": "Selecteer je primaire GPU-leverancier"
-    },
-    "Stream": {
-      "Question": "Hoe agressief wil je je updates? ",
-      "DefaultSelection": "Selecteer je updatekanaal",
-      "Stable": "Bluefin (voor enthousiastelingen, gebaseerd op Fedora {version})"
-    },
-    "Download": {
-      "Iso": "Download de ISO",
-      "Registry": "Bekijk details op de GitHub Container Registry",
-      "Checksum": "Verifieer (SHA256)",
-      "DeveloperNote": "Bekijk [Introductie tot Bluefin DX](https://docs.projectbluefin.io/bluefin-dx).",
-      "DollyChill": "Dolly chillt bij je ISO-link"
-    }
+    "Title": "Probeer Bluefin"
   },
   "NewsTitle": "Nieuws",
   "Faq": {

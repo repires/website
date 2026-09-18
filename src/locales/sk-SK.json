@@ -42,30 +42,7 @@
     "AppendixText": "Projekt Bluefin nie je dokončený produkt, je to passion project vytváraný [nadšencami do cloud-native technológií](https://github.com/ublue-os/bluefin/graphs/contributors), ktorí chcú dosiahnuť spoľahlivejší a udržateľnejší Linuxový zážitok. Tu môžeš vidieť [súčasné problémy](https://github.com/ublue-os/bluefin/issues). Bluefin reprezentuje majestátneho a krásneho tvora, dokonalého predátora vo svete ktorý nevyhnuteľne čelí výzvam. Musíme sa mu prispôsobiť. Dokážeme to **spoločne**."
   },
   "TryBluefin": {
-    "Title": "Vyskúšať Bluefin",
-    "Description": "Použi formulár nižšie pre získanie správneho ISO súboru pre tvoj hardware a použitie. Náš tím odporúča <a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> pre tvorbu inštalačných médií.",
-    "Developer": {
-      "Question": "Si vývojár?",
-      "DefaultSelection": "Zahrnúť developer tooling",
-      "Yes": "Áno",
-      "No": "Nie"
-    },
-    "Gpu": {
-      "Question": "Kto je výrobcom tvojej hlavnej grafickej karty? ",
-      "DefaultSelection": "Zvol výrobcu grafickej karty"
-    },
-    "Stream": {
-      "Question": "Ako agresívne máš rád svoje updaty? ",
-      "DefaultSelection": "Vyber kanál aktualizácií",
-      "Stable": "Bluefin (pre nadšencov, založený na Fedore {version})"
-    },
-    "Download": {
-      "Iso": "Stiahnuť ISO",
-      "Registry": "Zobraziť podrobnosti na GitHub Container Registry",
-      "Checksum": "Overiť (SHA256)",
-      "DeveloperNote": "Pozrieť [Úvod do Bluefin DX](https://docs.projectbluefin.io/bluefin-dx).",
-      "DollyChill": "Dolly odpočívajúca pri tvojom ISO linku"
-    }
+    "Title": "Vyskúšať Bluefin"
   },
   "NewsTitle": "Novinky",
   "Faq": {

@@ -42,30 +42,7 @@
     "AppendixText": "Projekto Bluefin ne estas finita produkto, ŝi estas daŭra pasia projekto prizorgata de [nub-indiĝenaj entuziasmloj](https://github.com/ublue-os/bluefin/graphs/contributors) kiuj serĉas pli fidindan kaj prizorgeblan Linuksan labortablan sperton. Kontrolu la [malfermitajn problemojn](https://github.com/ublue-os/bluefin/issues).\n\nŜi reprezentas la plej modernan arton ... bela kaj unika estaĵo. Perfekta predanto por mondo kiu neeviteble alfrontos defiojn. Ni devas adaptiĝi. Ni povas fari tion **kune**."
   },
   "TryBluefin": {
-    "Title": "Provu Bluefin",
-    "Description": "Uzu la formularon sube por akiri la ĝustan ISO-elŝuton por via aparataro kaj uzkazo. La teamo rekomendas <a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> por krei instalan portilon:",
-    "Developer": {
-      "Question": "Ĉu vi estas programisto?",
-      "DefaultSelection": "Inkluzivi programistajn ilojn",
-      "Yes": "Jes",
-      "No": "Ne"
-    },
-    "Gpu": {
-      "Question": "Kiu estas la vendisto de via ĉefa GPU? ",
-      "DefaultSelection": "Elektu vian ĉefan GPU-vendiston"
-    },
-    "Stream": {
-      "Question": "Kiom agresema vi ŝatas viajn ĝisdatigojn? ",
-      "DefaultSelection": "Elektu vian ĝisdatigan fluon",
-      "Stable": "Bluefin (por entuziasmloj, bazita sur Fedora {version})"
-    },
-    "Download": {
-      "Iso": "Elŝuti la ISO",
-      "Registry": "Vidi detalojn en la GitHub Container Registry",
-      "Checksum": "Kontroli (SHA256)",
-      "DeveloperNote": "Kontrolu [Enkonduko al Bluefin DX](https://docs.projectbluefin.io/bluefin-dx).",
-      "DollyChill": "Dolly malstreĉiĝanta apud via ISO-ligilo"
-    }
+    "Title": "Provu Bluefin"
   },
   "NewsTitle": "Novaĵoj",
   "Faq": {

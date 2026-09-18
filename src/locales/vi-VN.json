@@ -42,30 +42,7 @@
     "AppendixText": "Dự án Bluefin không phải là một sản phẩm hoàn thiện, cô ấy là dự án tâm huyết đang được phát triển bởi [những người yêu thích công nghệ đám mây](https://github.com/ublue-os/bluefin/graphs/contributors) những người mong muốn tạo ra trải nghiệm Linux desktop đáng tin cậy và dễ bảo trì hơn. Hãy ghé thăm trang [open issues](https://github.com/ublue-os/bluefin/issues).\n\nCô ấy là biểu tượng của sự hoàn mỹ … một sinh vật tuyệt mỹ và độc nhất. Một kẻ săn mồi hoàn hảo cho một thế giới chắc chắn sẽ phải đối mặt với những thách thức. Chúng ta phải thích nghi. Chúng ta có thể làm được điều đó **cùng với nhau**."
   },
   "TryBluefin": {
-    "Title": "Dùng thử Bluefin",
-    "Description": "Dùng biểu mẫu bên dưới để tải chính xác file ISO phù hợp với phần cứng và nhu cầu của bạn. Chúng tôi khuyên dùng <a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> để tạo bản cài đặt:",
-    "Developer": {
-      "Question": "Bạn có phải là lập trình viên không?",
-      "DefaultSelection": "Bao gồm các công cụ lập trình",
-      "Yes": "Có",
-      "No": "Không"
-    },
-    "Gpu": {
-      "Question": "GPU chính của bạn là hãng nào? ",
-      "DefaultSelection": "Hãy chọn hãng GPU chính của bạn"
-    },
-    "Stream": {
-      "Question": "Bạn muốn được cập nhật thường xuyên như thế nào? ",
-      "DefaultSelection": "Hãy chọn tần suất cập nhật của bạn",
-      "Stable": "Bluefin (dành cho người đam mê, dựa trên Fedora {version})"
-    },
-    "Download": {
-      "Iso": "Tải xuống bản ISO",
-      "Registry": "Xem chi tiết bản cài đặt trên GitHub Container Registry",
-      "Checksum": "Kiểm tra (SHA256)",
-      "DeveloperNote": "Xem ngay [Giới thiệu về Bluefin DX](https://docs.projectbluefin.io/bluefin-dx).",
-      "DollyChill": "Dolly chilling near your ISO link"
-    }
+    "Title": "Dùng thử Bluefin"
   },
   "NewsTitle": "Tin tức",
   "Faq": {

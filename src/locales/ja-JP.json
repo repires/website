@@ -42,30 +42,7 @@
     "AppendixText": "Project Bluefin は完成した製品ではなく、より信頼性が高く保守可能な Linux デスクトップ体験を求める [クラウドネイティブ愛好家](https://github.com/ublue-os/bluefin/graphs/contributors) によって維持されている継続的な情熱プロジェクトです。[未解決の課題](https://github.com/ublue-os/bluefin/issues) をご覧ください。\n\n彼女は最先端を代表しています…美しくユニークな生き物です。必然的に課題に直面する世界のための完璧な捕食者。私たちは適応しなければなりません。**一緒に**それができるのです。"
   },
   "TryBluefin": {
-    "Title": "Bluefin を試す",
-    "Description": "以下のフォームを使用して、お使いのハードウェアとユースケースに適した ISO ダウンロードリンクを取得してください。チームは、インストールメディアを作成するために<a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> を推奨しています：",
-    "Developer": {
-      "Question": "開発者ですか？",
-      "DefaultSelection": "開発者ツールを含める",
-      "Yes": "はい",
-      "No": "いいえ"
-    },
-    "Gpu": {
-      "Question": "主要 GPU のベンダーは誰ですか？",
-      "DefaultSelection": "主要 GPU ベンダーを選択"
-    },
-    "Stream": {
-      "Question": "更新の積極性はどの程度がいいですか？",
-      "DefaultSelection": "更新ストリームを選択",
-      "Stable": "Bluefin（愛好家向け、Fedora {version} ベース）"
-    },
-    "Download": {
-      "Iso": "ISO をダウンロード",
-      "Registry": "GitHub Container Registry で詳細を表示",
-      "Checksum": "検証 (SHA256)",
-      "DeveloperNote": "[Bluefin DX の紹介](https://docs.projectbluefin.io/bluefin-dx) をご覧ください。",
-      "DollyChill": "ISO リンクの近くでくつろぐ Dolly"
-    }
+    "Title": "Bluefin を試す"
   },
   "NewsTitle": "ニュース",
   "Faq": {

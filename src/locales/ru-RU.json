@@ -42,30 +42,7 @@
     "AppendixText": "Проект Bluefin это незавершенный продукт. Это проект является постоянным увлечением для [cloud-native энтузиастов](https://github.com/ublue-os/bluefin/graphs/contributors) которые ищут более надежный и поддерживаемый опыт настольного Linux. Смотрите [известные проблемы](https://github.com/ublue-os/bluefin/issues).\n\nОно олицетворяет собой самое современное... прекрасное и уникальное создание. Идеальный хищник для мира, который неизбежно столкнется с вызовами. Мы должны адаптироваться. Мы можем сделать это **вместе**."
   },
   "TryBluefin": {
-    "Title": "Попробовать Bluefin",
-    "Description": "Используйте форму ниже, чтобы получить нужный вам ISO образ адаптированный под ваше железо и задачи. Наша команда рекомендует <a href='https://flathub.org/apps/org.fedoraproject.MediaWriter'>Fedora Media Writer</a> для создания загрузочного устройства:",
-    "Developer": {
-      "Question": "Вы разработчик?",
-      "DefaultSelection": "Включить в образ программы для разработки",
-      "Yes": "Да",
-      "No": "Нет"
-    },
-    "Gpu": {
-      "Question": "Какой производитель у вашего GPU? ",
-      "DefaultSelection": "Выбрать производителя GPU"
-    },
-    "Stream": {
-      "Question": "Насколько сильно вы любите обновления? ",
-      "DefaultSelection": "Выбрать систему обновлений",
-      "Stable": "Bluefin (для энтузиастов, основано на Fedora {version})"
-    },
-    "Download": {
-      "Iso": "Загрузить ISO",
-      "Registry": "Посмотреть детали на GitHub",
-      "Checksum": "Верификация (SHA256)",
-      "DeveloperNote": "Смотрите [Введение в Bluefin DX](https://docs.projectbluefin.io/bluefin-dx).",
-      "DollyChill": "Dolly раслабляется возле ссылки на образ"
-    }
+    "Title": "Попробовать Bluefin"
   },
   "NewsTitle": "Новости",
   "Faq": {

@@ -42,37 +42,7 @@
     "AppendixText": "Project Bluefin 並非完成品，而是[各位雲端原生發燒友](https://github.com/ublue-os/bluefin/graphs/contributors)密密維護的激情項目，以求取更可靠、更易維護的 Linux 桌面體驗。參見[各項未解決問題](https://github.com/ublue-os/bluefin/issues)。\n\n她代表了最先進的技術……一個美麗而獨特的生物。一個完美的掠食者，在這個難免面對挑戰的世界裡。我們必須適應。我們可以**一起**面對挑戰。"
   },
   "TryBluefin": {
-    "Title": "試用 Bluefin",
-    "Description": "以下方表格取得為您硬件及用例而設的正確 ISO 下載連結。\n\n注意：這些 ISO 僅作試驗用，請[提出任何問題](https://github.com/ublue-os/titanoboa/issues)，多謝！\n\n建議以[Fedora Media Writer](https://flathub.org/apps/org.fedoraproject.MediaWriter)製作安裝媒體，不支援 Ventoy：\n",
-    "Developer": {
-      "Question": "您是否開發者？",
-      "DefaultSelection": "加入開發者工具",
-      "Yes": "是",
-      "No": "否"
-    },
-    "Architecture": {
-      "Question": "請選擇系統架構（不支援舊 BIOS）",
-      "x86": "x86_64（大多數標準）",
-      "arm": "ARM64"
-    },
-    "Gpu": {
-      "Question": "請選擇顯卡（GPU）廠商（不支援舊 Nvidia 卡）",
-      "DefaultSelection": "選擇主要 GPU 廠商"
-    },
-    "Stream": {
-      "Question": "請選擇更新頻率",
-      "DefaultSelection": "更新頻率",
-      "Stable": "Bluefin（推薦給發燒友）",
-      "LTS": "Bluefin LTS"
-    },
-    "Download": {
-      "Iso": "下載 ISO",
-      "Registry": "於 GitHub Container Registry 查看細節",
-      "Checksum": "核對（SHA256）",
-      "DocumentationURL": "參閱 [Bluefin 文檔](https://docs.projectbluefin.io/)，包含安裝運行簿，15分鐘內為自己成功做好準備，踏進新世界。<br/><br/>",
-      "DeveloperNote": "參閱[Bluefin DX 簡介](https://docs.projectbluefin.io/bluefin-dx)。",
-      "DollyChill": "Dolly chilling near your ISO link"
-    }
+    "Title": "試用 Bluefin"
   },
   "NewsTitle": "最新消息",
   "Faq": {
